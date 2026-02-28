@@ -1,0 +1,17 @@
+name: "Good weather - normal operations"
+description: "All weather above minima, should schedule all sorties with GO decisions"
+base_icao: "VOBG"
+weather_state:
+  VOBG:
+    ceiling: 3500
+    visibility: 10
+    wind_speed: 5
+    temperature: 25
+expected_outcomes:
+  hard_constraint_violations: 0
+  coverage_rate: ">= 0.8"
+  go_rate: ">= 0.9"
+  no_go_rate: "<= 0.1"
+  sim_conversion_rate: "= 0"
+  citation_coverage: ">= 0.9"
+  weather_accuracy: ">= 0.9"

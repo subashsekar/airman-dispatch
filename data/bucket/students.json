@@ -1,0 +1,208 @@
+{
+  "students": [
+    {
+      "id": "S001",
+      "name": "John Smith",
+      "stage": "PPL",
+      "priority": 5,
+      "solo_eligible": false,
+      "required_sorties_week": 4,
+      "availability": {
+        "monday": ["S1", "S2", "S3", "S4"],
+        "tuesday": ["S1", "S2", "S3", "S4"],
+        "wednesday": ["S1", "S2", "S3", "S4"],
+        "thursday": ["S1", "S2", "S3", "S4"],
+        "friday": ["S1", "S2", "S3", "S4"],
+        "saturday": ["S1", "S2"],
+        "sunday": []
+      }
+    },
+    {
+      "id": "S002",
+      "name": "Sarah Johnson",
+      "stage": "PPL",
+      "priority": 4,
+      "solo_eligible": true,
+      "required_sorties_week": 3,
+      "availability": {
+        "monday": ["S2", "S3", "S4"],
+        "tuesday": ["S2", "S3", "S4"],
+        "wednesday": ["S2", "S3", "S4"],
+        "thursday": ["S2", "S3", "S4"],
+        "friday": ["S2", "S3", "S4"],
+        "saturday": ["S1", "S2", "S3"],
+        "sunday": ["S1", "S2"]
+      }
+    },
+    {
+      "id": "S003",
+      "name": "Mike Chen",
+      "stage": "CPL",
+      "priority": 5,
+      "solo_eligible": true,
+      "required_sorties_week": 5,
+      "availability": {
+        "monday": ["S1", "S2", "S3", "S4", "S5"],
+        "tuesday": ["S1", "S2", "S3", "S4", "S5"],
+        "wednesday": ["S1", "S2", "S3", "S4", "S5"],
+        "thursday": ["S1", "S2", "S3", "S4", "S5"],
+        "friday": ["S1", "S2", "S3", "S4", "S5"],
+        "saturday": ["S1", "S2", "S3", "S4"],
+        "sunday": ["S1", "S2", "S3"]
+      }
+    },
+    {
+      "id": "S004",
+      "name": "Emily Davis",
+      "stage": "IR",
+      "priority": 5,
+      "solo_eligible": true,
+      "required_sorties_week": 4,
+      "availability": {
+        "monday": ["S1", "S2", "S3", "S4"],
+        "tuesday": ["S1", "S2", "S3", "S4"],
+        "wednesday": ["S1", "S2", "S3", "S4"],
+        "thursday": ["S1", "S2", "S3", "S4"],
+        "friday": ["S1", "S2", "S3", "S4"],
+        "saturday": ["S1", "S2"],
+        "sunday": []
+      }
+    },
+    {
+      "id": "S005",
+      "name": "Robert Wilson",
+      "stage": "PPL",
+      "priority": 3,
+      "solo_eligible": false,
+      "required_sorties_week": 3,
+      "availability": {
+        "monday": ["S3", "S4", "S5"],
+        "tuesday": ["S3", "S4", "S5"],
+        "wednesday": ["S3", "S4", "S5"],
+        "thursday": ["S3", "S4", "S5"],
+        "friday": ["S3", "S4", "S5"],
+        "saturday": ["S2", "S3", "S4"],
+        "sunday": ["S2", "S3"]
+      }
+    },
+    {
+      "id": "S006",
+      "name": "Lisa Anderson",
+      "stage": "CPL",
+      "priority": 4,
+      "solo_eligible": true,
+      "required_sorties_week": 4,
+      "availability": {
+        "monday": ["S1", "S2", "S3"],
+        "tuesday": ["S1", "S2", "S3"],
+        "wednesday": ["S1", "S2", "S3"],
+        "thursday": ["S1", "S2", "S3"],
+        "friday": ["S1", "S2", "S3"],
+        "saturday": ["S1", "S2", "S3", "S4"],
+        "sunday": ["S1", "S2"]
+      }
+    },
+    {
+      "id": "S007",
+      "name": "David Brown",
+      "stage": "ME",
+      "priority": 5,
+      "solo_eligible": true,
+      "required_sorties_week": 3,
+      "availability": {
+        "monday": ["S2", "S3", "S4"],
+        "tuesday": ["S2", "S3", "S4"],
+        "wednesday": ["S2", "S3", "S4"],
+        "thursday": ["S2", "S3", "S4"],
+        "friday": ["S2", "S3", "S4"],
+        "saturday": ["S1", "S2", "S3"],
+        "sunday": ["S1", "S2"]
+      }
+    },
+    {
+      "id": "S008",
+      "name": "Jennifer Taylor",
+      "stage": "PPL",
+      "priority": 2,
+      "solo_eligible": false,
+      "required_sorties_week": 2,
+      "availability": {
+        "monday": ["S4", "S5"],
+        "tuesday": ["S4", "S5"],
+        "wednesday": ["S4", "S5"],
+        "thursday": ["S4", "S5"],
+        "friday": ["S4", "S5"],
+        "saturday": ["S3", "S4"],
+        "sunday": []
+      }
+    },
+    {
+      "id": "S009",
+      "name": "Christopher Lee",
+      "stage": "IR",
+      "priority": 4,
+      "solo_eligible": true,
+      "required_sorties_week": 4,
+      "availability": {
+        "monday": ["S1", "S2", "S3", "S4"],
+        "tuesday": ["S1", "S2", "S3", "S4"],
+        "wednesday": ["S1", "S2", "S3", "S4"],
+        "thursday": ["S1", "S2", "S3", "S4"],
+        "friday": ["S1", "S2", "S3", "S4"],
+        "saturday": ["S1", "S2", "S3"],
+        "sunday": ["S1", "S2"]
+      }
+    },
+    {
+      "id": "S010",
+      "name": "Amanda Martinez",
+      "stage": "CPL",
+      "priority": 3,
+      "solo_eligible": true,
+      "required_sorties_week": 3,
+      "availability": {
+        "monday": ["S2", "S3", "S4", "S5"],
+        "tuesday": ["S2", "S3", "S4", "S5"],
+        "wednesday": ["S2", "S3", "S4", "S5"],
+        "thursday": ["S2", "S3", "S4", "S5"],
+        "friday": ["S2", "S3", "S4", "S5"],
+        "saturday": ["S2", "S3", "S4"],
+        "sunday": ["S2", "S3"]
+      }
+    },
+    {
+      "id": "S011",
+      "name": "Kevin Thompson",
+      "stage": "PPL",
+      "priority": 4,
+      "solo_eligible": false,
+      "required_sorties_week": 3,
+      "availability": {
+        "monday": ["S1", "S2", "S3"],
+        "tuesday": ["S1", "S2", "S3"],
+        "wednesday": ["S1", "S2", "S3"],
+        "thursday": ["S1", "S2", "S3"],
+        "friday": ["S1", "S2", "S3"],
+        "saturday": ["S1", "S2"],
+        "sunday": ["S1"]
+      }
+    },
+    {
+      "id": "S012",
+      "name": "Michelle Garcia",
+      "stage": "IR",
+      "priority": 5,
+      "solo_eligible": true,
+      "required_sorties_week": 5,
+      "availability": {
+        "monday": ["S1", "S2", "S3", "S4", "S5"],
+        "tuesday": ["S1", "S2", "S3", "S4", "S5"],
+        "wednesday": ["S1", "S2", "S3", "S4", "S5"],
+        "thursday": ["S1", "S2", "S3", "S4", "S5"],
+        "friday": ["S1", "S2", "S3", "S4", "S5"],
+        "saturday": ["S1", "S2", "S3", "S4"],
+        "sunday": ["S1", "S2", "S3"]
+      }
+    }
+  ]
+}

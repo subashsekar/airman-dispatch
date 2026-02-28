@@ -1,0 +1,16 @@
+name: "Fog conditions - all NO-GO"
+description: "Severe visibility restriction due to fog"
+base_icao: "VOBG"
+weather_state:
+  VOBG:
+    ceiling: 500
+    visibility: 1
+    wind_speed: 5
+    temperature: 15
+expected_outcomes:
+  hard_constraint_violations: 0
+  coverage_rate: ">= 0.5"
+  go_rate: "= 0"
+  no_go_rate: ">= 0.8"
+  sim_conversion_rate: ">= 0"
+  citation_coverage: ">= 0.9"

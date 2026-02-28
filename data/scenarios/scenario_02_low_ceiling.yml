@@ -1,0 +1,17 @@
+name: "Low ceiling - SIM conversions"
+description: "Ceiling below minima for circuits, should convert eligible sorties to SIM"
+base_icao: "VOBG"
+weather_state:
+  VOBG:
+    ceiling: 800
+    visibility: 10
+    wind_speed: 5
+    temperature: 20
+expected_outcomes:
+  hard_constraint_violations: 0
+  coverage_rate: ">= 0.7"
+  go_rate: "<= 0.3"
+  no_go_rate: ">= 0.3"
+  sim_conversion_rate: "> 0"
+  citation_coverage: ">= 0.9"
+  weather_accuracy: ">= 0.8"

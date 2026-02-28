@@ -1,0 +1,14 @@
+name: "Checkride preparation"
+description: "Checkride prep with elevated minima requirements"
+base_icao: "VOBG"
+weather_state:
+  VOBG:
+    ceiling: 2500
+    visibility: 8
+    wind_speed: 10
+    temperature: 20
+expected_outcomes:
+  hard_constraint_violations: 0
+  coverage_rate: ">= 0.7"
+  go_rate: ">= 0.5"
+  citation_coverage: ">= 0.9"

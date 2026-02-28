@@ -1,0 +1,94 @@
+{
+  "aircraft": [
+    {
+      "id": "AC01",
+      "type": "C172",
+      "maintenance_status": "available",
+      "availability_windows": [
+        {"day": "monday", "start": "07:00", "end": "19:00"},
+        {"day": "tuesday", "start": "07:00", "end": "19:00"},
+        {"day": "wednesday", "start": "07:00", "end": "19:00"},
+        {"day": "thursday", "start": "07:00", "end": "19:00"},
+        {"day": "friday", "start": "07:00", "end": "19:00"},
+        {"day": "saturday", "start": "08:00", "end": "17:00"},
+        {"day": "sunday", "start": "08:00", "end": "17:00"}
+      ],
+      "sim_equivalent": "FTD_C172"
+    },
+    {
+      "id": "AC02",
+      "type": "C172",
+      "maintenance_status": "available",
+      "availability_windows": [
+        {"day": "monday", "start": "07:00", "end": "19:00"},
+        {"day": "tuesday", "start": "07:00", "end": "19:00"},
+        {"day": "wednesday", "start": "07:00", "end": "19:00"},
+        {"day": "thursday", "start": "07:00", "end": "19:00"},
+        {"day": "friday", "start": "07:00", "end": "19:00"},
+        {"day": "saturday", "start": "08:00", "end": "17:00"},
+        {"day": "sunday", "start": "08:00", "end": "17:00"}
+      ],
+      "sim_equivalent": "FTD_C172"
+    },
+    {
+      "id": "AC03",
+      "type": "PA28",
+      "maintenance_status": "available",
+      "availability_windows": [
+        {"day": "monday", "start": "07:00", "end": "19:00"},
+        {"day": "tuesday", "start": "07:00", "end": "19:00"},
+        {"day": "wednesday", "start": "07:00", "end": "19:00"},
+        {"day": "thursday", "start": "07:00", "end": "19:00"},
+        {"day": "friday", "start": "07:00", "end": "19:00"},
+        {"day": "saturday", "start": "08:00", "end": "17:00"},
+        {"day": "sunday", "start": "08:00", "end": "17:00"}
+      ],
+      "sim_equivalent": "FTD_PA28"
+    },
+    {
+      "id": "AC04",
+      "type": "PA28",
+      "maintenance_status": "maintenance",
+      "availability_windows": [
+        {"day": "monday", "start": "07:00", "end": "19:00"},
+        {"day": "tuesday", "start": "07:00", "end": "19:00"},
+        {"day": "wednesday", "start": "07:00", "end": "19:00"},
+        {"day": "thursday", "start": "07:00", "end": "19:00"},
+        {"day": "friday", "start": "07:00", "end": "19:00"},
+        {"day": "saturday", "start": "08:00", "end": "17:00"},
+        {"day": "sunday", "start": "08:00", "end": "17:00"}
+      ],
+      "sim_equivalent": "FTD_PA28"
+    },
+    {
+      "id": "AC05",
+      "type": "C172",
+      "maintenance_status": "available",
+      "availability_windows": [
+        {"day": "monday", "start": "08:00", "end": "18:00"},
+        {"day": "tuesday", "start": "08:00", "end": "18:00"},
+        {"day": "wednesday", "start": "08:00", "end": "18:00"},
+        {"day": "thursday", "start": "08:00", "end": "18:00"},
+        {"day": "friday", "start": "08:00", "end": "18:00"},
+        {"day": "saturday", "start": "09:00", "end": "16:00"},
+        {"day": "sunday", "start": "09:00", "end": "16:00"}
+      ],
+      "sim_equivalent": "FTD_C172"
+    },
+    {
+      "id": "AC06",
+      "type": "BE76",
+      "maintenance_status": "available",
+      "availability_windows": [
+        {"day": "monday", "start": "07:00", "end": "19:00"},
+        {"day": "tuesday", "start": "07:00", "end": "19:00"},
+        {"day": "wednesday", "start": "07:00", "end": "19:00"},
+        {"day": "thursday", "start": "07:00", "end": "19:00"},
+        {"day": "friday", "start": "07:00", "end": "19:00"},
+        {"day": "saturday", "start": "08:00", "end": "17:00"},
+        {"day": "sunday", "start": "08:00", "end": "17:00"}
+      ],
+      "sim_equivalent": "FTD_BE76"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+name: "IR instrument procedures"
+description: "Instrument rating procedures training"
+base_icao: "VOBG"
+weather_state:
+  VOBG:
+    ceiling: 1000
+    visibility: 4
+    wind_speed: 12
+    temperature: 18
+expected_outcomes:
+  hard_constraint_violations: 0
+  coverage_rate: ">= 0.7"
+  go_rate: ">= 0.4"
+  sim_conversion_rate: ">= 0"
+  citation_coverage: ">= 0.9"

@@ -1,0 +1,179 @@
+{
+  "instructors": [
+    {
+      "id": "I001",
+      "name": "Captain James Miller",
+      "ratings": ["CIRCUITS", "NAV", "INSTRUMENT", "SOLO"],
+      "currency": {
+        "CIRCUITS": "2024-02-15",
+        "NAV": "2024-02-10",
+        "INSTRUMENT": "2024-02-20",
+        "SOLO": "2024-02-18"
+      },
+      "max_duty_hours_day": 8,
+      "sim_instructor": true,
+      "availability": {
+        "monday": ["S1", "S2", "S3", "S4", "S5"],
+        "tuesday": ["S1", "S2", "S3", "S4", "S5"],
+        "wednesday": ["S1", "S2", "S3", "S4", "S5"],
+        "thursday": ["S1", "S2", "S3", "S4", "S5"],
+        "friday": ["S1", "S2", "S3", "S4", "S5"],
+        "saturday": ["S1", "S2", "S3"],
+        "sunday": []
+      }
+    },
+    {
+      "id": "I002",
+      "name": "Captain Sarah Williams",
+      "ratings": ["CIRCUITS", "NAV", "SOLO"],
+      "currency": {
+        "CIRCUITS": "2024-02-22",
+        "NAV": "2024-02-19",
+        "SOLO": "2024-02-21"
+      },
+      "max_duty_hours_day": 8,
+      "sim_instructor": false,
+      "availability": {
+        "monday": ["S1", "S2", "S3", "S4"],
+        "tuesday": ["S1", "S2", "S3", "S4"],
+        "wednesday": ["S1", "S2", "S3", "S4"],
+        "thursday": ["S1", "S2", "S3", "S4"],
+        "friday": ["S1", "S2", "S3", "S4"],
+        "saturday": ["S1", "S2", "S3", "S4"],
+        "sunday": ["S1", "S2"]
+      }
+    },
+    {
+      "id": "I003",
+      "name": "Captain Michael Brown",
+      "ratings": ["CIRCUITS", "NAV", "INSTRUMENT", "MULTI_ENGINE", "SOLO"],
+      "currency": {
+        "CIRCUITS": "2024-02-20",
+        "NAV": "2024-02-18",
+        "INSTRUMENT": "2024-02-23",
+        "MULTI_ENGINE": "2024-02-15",
+        "SOLO": "2024-02-22"
+      },
+      "max_duty_hours_day": 8,
+      "sim_instructor": true,
+      "availability": {
+        "monday": ["S2", "S3", "S4", "S5"],
+        "tuesday": ["S2", "S3", "S4", "S5"],
+        "wednesday": ["S2", "S3", "S4", "S5"],
+        "thursday": ["S2", "S3", "S4", "S5"],
+        "friday": ["S2", "S3", "S4", "S5"],
+        "saturday": ["S1", "S2", "S3"],
+        "sunday": ["S1", "S2"]
+      }
+    },
+    {
+      "id": "I004",
+      "name": "Captain Linda Davis",
+      "ratings": ["CIRCUITS", "NAV", "INSTRUMENT"],
+      "currency": {
+        "CIRCUITS": "2024-02-21",
+        "NAV": "2024-02-17",
+        "INSTRUMENT": "2024-02-24"
+      },
+      "max_duty_hours_day": 6,
+      "sim_instructor": true,
+      "availability": {
+        "monday": ["S1", "S2", "S3"],
+        "tuesday": ["S1", "S2", "S3"],
+        "wednesday": ["S1", "S2", "S3"],
+        "thursday": ["S1", "S2", "S3"],
+        "friday": ["S1", "S2", "S3"],
+        "saturday": [],
+        "sunday": []
+      }
+    },
+    {
+      "id": "I005",
+      "name": "Captain Robert Johnson",
+      "ratings": ["CIRCUITS", "NAV", "SOLO", "CHECK_PILOT"],
+      "currency": {
+        "CIRCUITS": "2024-02-19",
+        "NAV": "2024-02-16",
+        "SOLO": "2024-02-20",
+        "CHECK_PILOT": "2024-02-14"
+      },
+      "max_duty_hours_day": 8,
+      "sim_instructor": false,
+      "availability": {
+        "monday": ["S3", "S4", "S5"],
+        "tuesday": ["S3", "S4", "S5"],
+        "wednesday": ["S3", "S4", "S5"],
+        "thursday": ["S3", "S4", "S5"],
+        "friday": ["S3", "S4", "S5"],
+        "saturday": ["S2", "S3", "S4"],
+        "sunday": ["S2", "S3"]
+      }
+    },
+    {
+      "id": "I006",
+      "name": "Captain Patricia Wilson",
+      "ratings": ["CIRCUITS", "NAV", "INSTRUMENT", "SOLO"],
+      "currency": {
+        "CIRCUITS": "2024-02-23",
+        "NAV": "2024-02-20",
+        "INSTRUMENT": "2024-02-25",
+        "SOLO": "2024-02-22"
+      },
+      "max_duty_hours_day": 8,
+      "sim_instructor": true,
+      "availability": {
+        "monday": ["S1", "S2", "S3", "S4", "S5"],
+        "tuesday": ["S1", "S2", "S3", "S4", "S5"],
+        "wednesday": ["S1", "S2", "S3", "S4", "S5"],
+        "thursday": ["S1", "S2", "S3", "S4", "S5"],
+        "friday": ["S1", "S2", "S3", "S4", "S5"],
+        "saturday": ["S1", "S2", "S3", "S4"],
+        "sunday": ["S1", "S2", "S3"]
+      }
+    },
+    {
+      "id": "I007",
+      "name": "Captain Thomas Anderson",
+      "ratings": ["CIRCUITS", "NAV"],
+      "currency": {
+        "CIRCUITS": "2024-02-18",
+        "NAV": "2024-02-15"
+      },
+      "max_duty_hours_day": 8,
+      "sim_instructor": false,
+      "availability": {
+        "monday": ["S2", "S3", "S4"],
+        "tuesday": ["S2", "S3", "S4"],
+        "wednesday": ["S2", "S3", "S4"],
+        "thursday": ["S2", "S3", "S4"],
+        "friday": ["S2", "S3", "S4"],
+        "saturday": ["S1", "S2", "S3"],
+        "sunday": ["S1", "S2"]
+      }
+    },
+    {
+      "id": "I008",
+      "name": "Captain Elizabeth Taylor",
+      "ratings": ["CIRCUITS", "NAV", "INSTRUMENT", "MULTI_ENGINE", "SOLO", "CHECK_PILOT"],
+      "currency": {
+        "CIRCUITS": "2024-02-24",
+        "NAV": "2024-02-21",
+        "INSTRUMENT": "2024-02-26",
+        "MULTI_ENGINE": "2024-02-19",
+        "SOLO": "2024-02-23",
+        "CHECK_PILOT": "2024-02-17"
+      },
+      "max_duty_hours_day": 8,
+      "sim_instructor": true,
+      "availability": {
+        "monday": ["S1", "S2", "S3", "S4", "S5"],
+        "tuesday": ["S1", "S2", "S3", "S4", "S5"],
+        "wednesday": ["S1", "S2", "S3", "S4", "S5"],
+        "thursday": ["S1", "S2", "S3", "S4", "S5"],
+        "friday": ["S1", "S2", "S3", "S4", "S5"],
+        "saturday": ["S1", "S2", "S3", "S4"],
+        "sunday": ["S1", "S2", "S3"]
+      }
+    }
+  ]
+}

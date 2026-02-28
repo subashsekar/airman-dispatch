@@ -1,0 +1,17 @@
+name: "Marginal weather - mixed decisions"
+description: "Weather at minima boundaries, should make appropriate GO/NO-GO decisions"
+base_icao: "VOBG"
+weather_state:
+  VOBG:
+    ceiling: 1500
+    visibility: 5
+    wind_speed: 15
+    temperature: 20
+expected_outcomes:
+  hard_constraint_violations: 0
+  coverage_rate: ">= 0.7"
+  go_rate: ">= 0.3"
+  no_go_rate: ">= 0.1"
+  sim_conversion_rate: ">= 0"
+  citation_coverage: ">= 0.9"
+  weather_accuracy: ">= 0.7"

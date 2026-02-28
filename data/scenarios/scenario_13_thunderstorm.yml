@@ -1,0 +1,15 @@
+name: "Thunderstorm conditions"
+description: "Severe weather - all flights grounded"
+base_icao: "VOBG"
+weather_state:
+  VOBG:
+    ceiling: 200
+    visibility: 2
+    wind_speed: 35
+    temperature: 28
+expected_outcomes:
+  hard_constraint_violations: 0
+  coverage_rate: ">= 0.5"
+  go_rate: "= 0"
+  no_go_rate: ">= 0.9"
+  citation_coverage: ">= 0.9"

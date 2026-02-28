@@ -1,0 +1,15 @@
+name: "Crosswind at limits"
+description: "Wind conditions at crosswind component limits"
+base_icao: "VOBG"
+weather_state:
+  VOBG:
+    ceiling: 2500
+    visibility: 10
+    wind_speed: 20
+    wind_direction: 270
+    temperature: 22
+expected_outcomes:
+  hard_constraint_violations: 0
+  coverage_rate: ">= 0.7"
+  go_rate: ">= 0.5"
+  citation_coverage: ">= 0.9"
