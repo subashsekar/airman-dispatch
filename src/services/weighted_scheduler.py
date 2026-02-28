@@ -1,8 +1,8 @@
 """Weighted scheduler with objective function optimization."""
 
 import random
-from typing import List, Dict, Any, Optional, Tuple
-from datetime import datetime, date
+from typing import List, Dict, Optional
+from datetime import datetime
 from dataclasses import dataclass
 
 from src.schemas.roster import RosterInput, RosterSlot, RosterOutput

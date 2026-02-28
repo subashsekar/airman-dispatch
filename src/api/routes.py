@@ -2,14 +2,14 @@
 
 from datetime import date
 from typing import Optional, List
-from fastapi import APIRouter, Depends, HTTPException, BackgroundTasks
+from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from src.database import get_db
 from src.config import get_settings
 from src.schemas import (
     IngestionResult, RosterOutput, RosterRequest,
-    EvalReport, WeatherData
+    EvalReport
 )
 from src.models.roster_version import RosterVersion
 from src.services.ingestion import IngestionService
@@ -124,7 +124,6 @@ async def generate_roster(
         # Save the roster as a version in the roster_versions table
         import uuid
         from sqlalchemy import select, desc
-        from datetime import timedelta
         
         # Get the latest version number to increment
         latest_result = await db.execute(

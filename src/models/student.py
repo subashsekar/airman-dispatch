@@ -1,7 +1,6 @@
 """Student model for flight school students."""
 
 from datetime import datetime
-from typing import Optional, List
 from sqlalchemy import String, Integer, Boolean, JSON, DateTime, func
 from sqlalchemy.orm import Mapped, mapped_column
 

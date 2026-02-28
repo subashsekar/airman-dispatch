@@ -4,9 +4,9 @@ import json
 import hashlib
 from pathlib import Path
 from datetime import datetime
-from typing import Dict, List, Any, Optional
+from typing import Optional
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, delete
+from sqlalchemy import select
 
 from src.config import get_settings
 from src.models import Student, Instructor, Aircraft, Simulator, TimeSlot, IngestionRun
@@ -278,7 +278,6 @@ class IngestionService:
             if "students.json" in files_changed or not last_run:
                 data = self._load_json("students.json")
                 if last_run:
-                    old_data = {}  # Would need to store old data for comparison
                     changes_detected["students"] = {"status": "re-ingested"}
                 records_created += await self._ingest_students(data)
             

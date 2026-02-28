@@ -1,7 +1,6 @@
 """Tool definitions for LangGraph workflow."""
 
 from typing import Dict, List, Any
-from datetime import date
 from langchain.tools import tool
 
 

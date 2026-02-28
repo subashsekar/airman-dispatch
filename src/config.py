@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     embedding_model: str = "nomic-embed-text"
     
     # ChromaDB
-    chroma_url: str = "http://chroma:8000"  # Internal Docker network URL
+    chroma_url: str = "http://localhost:8001"  # Default, overridden by environment variable in docker
     
     # Data paths
     bucket_path: str = "./data/bucket"

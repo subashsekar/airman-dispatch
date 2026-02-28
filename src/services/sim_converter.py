@@ -34,7 +34,7 @@ class SimConverter:
     async def _get_sim_instructors(self) -> List[Instructor]:
         """Get instructors qualified for simulator instruction."""
         result = await self.db.execute(
-            select(Instructor).where(Instructor.sim_instructor == True)
+            select(Instructor).where(Instructor.sim_instructor)
         )
         return result.scalars().all()
     

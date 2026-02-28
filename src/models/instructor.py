@@ -1,7 +1,6 @@
 """Instructor model for flight instructors."""
 
 from datetime import datetime
-from typing import Optional, List
 from sqlalchemy import String, Integer, Boolean, JSON, DateTime, func
 from sqlalchemy.orm import Mapped, mapped_column
 
@@ -35,6 +34,5 @@ class Instructor(Base):
         if sortie_type not in self.currency:
             return False
         # Currency check: within 90 days
-        from datetime import timedelta
         last_flight = datetime.fromisoformat(self.currency[sortie_type])
         return (datetime.now() - last_flight).days <= 90

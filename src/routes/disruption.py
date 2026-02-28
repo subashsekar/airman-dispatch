@@ -16,9 +16,7 @@ from src.schemas.disruption import (
     StudentUnavailableEvent
 )
 from src.services.reallocation import DisruptionHandler
-from src.services.churn_minimizer import ChurnMinimizer
 from src.agents.workflow import reallocation_workflow
-from src.models.roster_version import RosterVersion
 
 router = APIRouter(prefix="/api/v1/disruptions", tags=["disruptions"])
 

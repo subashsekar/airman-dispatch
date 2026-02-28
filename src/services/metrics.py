@@ -3,7 +3,7 @@
 import time
 from typing import Dict, Any, List, Optional
 from datetime import datetime, timedelta
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from collections import defaultdict
 
 from prometheus_client import Counter, Histogram, Gauge, generate_latest

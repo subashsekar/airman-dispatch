@@ -1,13 +1,13 @@
 """Reallocation service for handling disruptions."""
 
 import uuid
-from datetime import datetime, date, timedelta
+from datetime import datetime, date
 from typing import List, Dict, Any, Optional
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, and_
 
-from src.models import Sortie, Aircraft, Instructor, Student, DisruptionEvent
-from src.schemas import WeatherData, DispatchDecision
+from src.models import Sortie, DisruptionEvent
+from src.schemas import WeatherData
 from src.services.dispatch import DispatchService
 from src.services.weather import WeatherService
 

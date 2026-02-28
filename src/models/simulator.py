@@ -1,7 +1,6 @@
 """Simulator model for flight simulators."""
 
 from datetime import datetime
-from typing import Optional
 from sqlalchemy import String, Integer, JSON, DateTime, func
 from sqlalchemy.orm import Mapped, mapped_column
 

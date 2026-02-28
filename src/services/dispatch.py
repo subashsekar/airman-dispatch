@@ -1,12 +1,12 @@
 """Dispatch service for making GO/NO-GO decisions."""
 
 from datetime import date
-from typing import Optional, List, Dict, Any
+from typing import List
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select
 
 from src.models import Sortie, Student
-from src.schemas import WeatherData, DispatchDecision, SortieAssignment
+from src.schemas import WeatherData, DispatchDecision
 from src.services.rag_engine import RAGEngine
 from src.services.weather import WeatherService
 

@@ -1,10 +1,8 @@
 """API routes for metrics and observability."""
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, HTTPException
 from fastapi.responses import PlainTextResponse
-from sqlalchemy.ext.asyncio import AsyncSession
 
-from src.database import get_async_session
 from src.services.metrics import metrics_service
 
 router = APIRouter(prefix="/api/v1/metrics", tags=["metrics"])

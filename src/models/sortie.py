@@ -1,7 +1,7 @@
 """Sortie model for scheduled flight/training sessions."""
 
 from datetime import datetime, date
-from typing import Optional, List
+from typing import Optional
 from sqlalchemy import String, Date, DateTime, ForeignKey, JSON, func
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 

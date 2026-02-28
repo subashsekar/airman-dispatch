@@ -1,10 +1,9 @@
 """Churn minimization service for reallocation."""
 
-from typing import List, Dict, Any, Set, Tuple
-from collections import defaultdict
+from typing import List, Dict, Any, Tuple
 
 from src.models import Sortie
-from src.schemas import RosterOutput, DayRoster, SortieAssignment
+from src.schemas import RosterOutput
 
 
 class ChurnMinimizer:

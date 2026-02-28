@@ -1,15 +1,13 @@
 """Scheduler service for generating rosters."""
 
-import uuid
 from datetime import date, timedelta
-from typing import List, Dict, Set, Optional, Tuple
+from typing import List, Optional
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, and_, func
+from sqlalchemy import select
 
 from src.models import Student, Instructor, Aircraft, Simulator, TimeSlot, Sortie
 from src.schemas import (
-    SortieAssignment, DayRoster, RosterOutput, UnassignedEntry,
-    WeatherData
+    SortieAssignment, DayRoster, RosterOutput, UnassignedEntry
 )
 
 
@@ -204,7 +202,6 @@ class Scheduler:
         students = await self._get_active_students()
         instructors = await self._get_available_instructors()
         aircraft = await self._get_available_aircraft()
-        simulators = await self._get_available_simulators()
         slots = await self._get_time_slots()
         
         # Sort students by priority (highest first)
@@ -216,8 +213,7 @@ class Scheduler:
         
         for day_offset in range(7):
             current_date = week_start + timedelta(days=day_offset)
-            day_name = self._get_day_name(current_date)
-            
+
             # Get existing sorties for this date
             existing_sorties = await self._get_existing_sorties(current_date)
             

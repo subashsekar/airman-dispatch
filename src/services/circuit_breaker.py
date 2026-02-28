@@ -1,12 +1,10 @@
 """Circuit breaker pattern for external service calls."""
 
-import time
 from enum import Enum
 from typing import Callable, Optional, Any
 from functools import wraps
-from datetime import datetime, timedelta
+from datetime import datetime
 
-from circuitbreaker import circuit
 
 
 class CircuitState(Enum):
@@ -59,7 +57,7 @@ class CircuitBreaker:
             result = func(*args, **kwargs)
             self._on_success()
             return result
-        except self.config.expected_exception as e:
+        except self.config.expected_exception:
             self._on_failure()
             raise
     
@@ -78,7 +76,7 @@ class CircuitBreaker:
             result = await func(*args, **kwargs)
             self._on_success()
             return result
-        except self.config.expected_exception as e:
+        except self.config.expected_exception:
             self._on_failure()
             raise
     

@@ -8,7 +8,6 @@ from sqlalchemy import select, desc
 
 from src.database import get_async_session
 from src.models.roster_version import RosterVersion
-from src.schemas.sortie import RosterOutput
 
 router = APIRouter(prefix="/api/v1/rosters", tags=["roster-versions"])
 
@@ -27,7 +26,6 @@ async def list_roster_versions(
         query = query.where(RosterVersion.week_start >= from_date)
     if to_date:
         # Assuming a week roster, compare with week_start + 6 days
-        from sqlalchemy import and_
         query = query.where(RosterVersion.week_start <= to_date)
     
     query = query.limit(limit)

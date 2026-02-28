@@ -101,12 +101,19 @@ jobs:
       run: |
         docker compose up -d
         echo "Waiting for services to start..."
-        sleep 60  # Wait for Ollama models to download
+        sleep 30
     
     - name: Check service health
       run: |
-        # Health check with retry
+        # Wait for ChromaDB
         for i in {1..10}; do
+          curl -f http://localhost:8001/api/v1/heartbeat && break
+          echo "Waiting for ChromaDB... attempt $i"
+          sleep 5
+        done
+        
+        # Wait for API with retry
+        for i in {1..30}; do
           curl -f http://localhost:8000/api/v1/health && break
           echo "Waiting for API... attempt $i"
           sleep 10
@@ -114,21 +121,36 @@ jobs:
     
     - name: Run smoke tests
       run: |
+        set -e
+        
         # Test ingestion
-        curl -X POST http://localhost:8000/api/v1/ingest/run
+        echo "Testing ingestion..."
+        curl -s -X POST http://localhost:8000/api/v1/ingest/run | jq .
         
         # Test RAG ingestion
-        curl -X POST http://localhost:8000/api/v1/rag/ingest
+        echo "Testing RAG ingestion..."
+        curl -s -X POST http://localhost:8000/api/v1/rag/ingest | jq .
         
         # Test roster generation
-        curl -X POST http://localhost:8000/api/v1/roster/generate \
+        echo "Testing roster generation..."
+        curl -s -X POST http://localhost:8000/api/v1/roster/generate \
           -H "Content-Type: application/json" \
-          -d '{"week_start": "2024-03-01", "base_icao": "VOBG"}'
+          -d '{"week_start": "2024-03-01", "base_icao": "VOBG"}' | jq .
         
         # Test evaluation harness
-        curl -X POST http://localhost:8000/api/v1/eval/run \
+        echo "Testing evaluation harness..."
+        EVAL_RESULT=$(curl -s -X POST http://localhost:8000/api/v1/eval/run \
           -H "Content-Type: application/json" \
-          -d '{"scenarios": ["scenario_01_good_weather"]}'
+          -d '{"scenarios": ["scenario_01_good_weather"]}')
+        echo "$EVAL_RESULT" | jq .
+        
+        # Quality gate: Check for hard constraint violations
+        VIOLATIONS=$(echo "$EVAL_RESULT" | jq '.overall_metrics.total_hard_violations // 0')
+        if [ "$VIOLATIONS" -gt 0 ]; then
+          echo "❌ Quality gate failed: $VIOLATIONS hard constraint violations found"
+          exit 1
+        fi
+        echo "✅ Quality gate passed: No hard constraint violations"
     
     - name: Cleanup
       if: always()

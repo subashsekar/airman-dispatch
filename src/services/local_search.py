@@ -2,12 +2,12 @@
 
 import random
 import math
-from typing import List, Dict, Any, Optional, Callable
+from typing import List, Any, Optional, Callable
 from dataclasses import dataclass
 from datetime import datetime
 
 from src.schemas.roster import RosterSlot, RosterOutput
-from src.services.weighted_scheduler import WeightedScheduler, ObjectiveWeights
+from src.services.weighted_scheduler import WeightedScheduler
 
 
 @dataclass

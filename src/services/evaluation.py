@@ -10,7 +10,7 @@ from sqlalchemy import select
 
 from src.config import get_settings
 from src.models import Sortie, Student
-from src.schemas import EvalReport, ScenarioResult, RosterRequest
+from src.schemas import EvalReport, ScenarioResult
 from src.services.scheduler import Scheduler
 from src.services.dispatch import DispatchService
 from src.services.weather import WeatherService
